@@ -17,7 +17,7 @@ Here we're not interested in showing javascript code, but rather in having inter
 
 ## aima-exercises
 
-This is a new project: build a web site (on githiub) for the exercises that were in the AIMA book for the third edition, but will be only online in the fourth edition. We want to have all the exercises available to students and teachers, and have a system where new exercises can be added by volunteers. As the GSoC student, you would set an example by adding high-quality exercises.
+This is a new project: build a web site (on Github) for the exercises that were in the AIMA book for the third edition, but will be only online in the fourth edition. We want to have all the exercises available to students and teachers, and have a system where new exercises can be added by volunteers. As the GSoC student, you would set an example by adding high-quality exercises.
 
 # Your Application
 
