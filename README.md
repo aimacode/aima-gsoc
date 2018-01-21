@@ -13,11 +13,11 @@ Finish the implementation of the pseudocode algorithms, and add documentation an
 
 ## aima-javascript
 
-Here we're not interested in showing javascript code, but rather in having interactive graphical demonstrations. So this role is for someone who can write javascriot, but more importantly someone with good graphic design sense, and an ability to invent good educational material.
+Here we're not interested in showing javascript code, but rather in having interactive graphical demonstrations. So this role is for someone who can write Javascript, but more importantly someone with good graphic design sense, and an ability to invent good educational material.
 
 ## aima-exercises
 
-This is a new project: build a web site (on githiub) for the exercises that were in the AIMA book for the third edition, but will be only online in the fourth edition. We want to have all the exercises available to students and teachers, and have a system where new exercises can be added by volunteers. As the GSoC student, you would set an example by adding high-quality exercises.
+This is a new project: build a web site (on Github) for the exercises that were in the AIMA book for the third edition, but will be only online in the fourth edition. We want to have all the exercises available to students and teachers, and have a system where new exercises can be added by volunteers. As the GSoC student, you would set an example by adding high-quality exercises.
 
 # Your Application
 
