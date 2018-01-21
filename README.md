@@ -13,7 +13,7 @@ Finish the implementation of the pseudocode algorithms, and add documentation an
 
 ## aima-javascript
 
-Here we're not interested in showing javascript code, but rather in having interactive graphical demonstrations. So this role is for someone who can write javascript, but more importantly someone with good graphic design sense, and an ability to invent good educational material.
+Here we're not interested in showing javascript code, but rather in having interactive graphical demonstrations. So this role is for someone who can write Javascript, but more importantly someone with good graphic design sense, and an ability to invent good educational material.
 
 ## aima-exercises
 
