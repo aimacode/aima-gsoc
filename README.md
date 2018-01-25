@@ -17,7 +17,7 @@ Here we're not interested in showing javascript code, but rather in having inter
 
 ## aima-exercises
 
-This is a new project: build a web site (on githiub) for the exercises that were in the AIMA book for the third edition, but will be only online in the fourth edition. That means we  need a student to help with some or all of these tasks:
+This is a new project: build a web site (on github) for the exercises that were in the AIMA book for the third edition, but will be only online in the fourth edition. That means we  need a student to help with some or all of these tasks:
 
 - Translate the current exercises (in LaTeX) into markdown.
 - Create some new, high-quality exercises.
