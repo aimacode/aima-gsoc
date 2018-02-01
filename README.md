@@ -7,7 +7,7 @@ We are looking for students to work on `aimacode` for the [Google Summer of Code
 
 Finish the implementation of the [pseudocode](https://github.com/aimacode/aima-pseudocode) algorithms in Python: we have [a list](https://github.com/aimacode/aima-python/blob/master/README.md) of half a dozen algorithms yet to implement, and a dozen still requiring tests. For this we're looking for coders with good taste: the code needs to work, of course, but it also needs to be easy for the reader to understand, and to have a very close (almost one-to-one) correspondance to the pseudocode in the book. 
 
-In addition to that, we would like to add ipython (jupyter) notebooks that exaplain how to use the algorithms, and show their application to specific domains, demonstrating both how to use the code, and how the underlying AI ideas work. The notebooks should also inspire the reader to try out nerw ideas of their own. This requires coding skills, but also English writing skill and good educational pedagogy. Potential mentors: Dragomir Radev, `dragomir.radev@yale.edu` and 
+In addition to that, we would like to add ipython (jupyter) notebooks that exaplain how to use the algorithms, and show their application to specific domains, demonstrating both how to use the code, and how the underlying AI ideas work. The notebooks should also inspire the reader to try out new ideas of their own. This requires coding skills, but also English writing skill and good educational pedagogy. Potential mentors: Dragomir Radev, `dragomir.radev@yale.edu` and 
 Pierre de Lacaze, `raymond.delacaze@gmail.com`.
 
 ## Project 2: Finish `aima-java` algorithms
@@ -17,7 +17,7 @@ The code needs to work, of course, but it also needs to be easy for the reader t
 
 ## Project 3: Graphical demos in `aima-javascript`
 
-Here we're not interested in showing javascript code that implements algorithms, but rather in having interactive graphical demonstrations. So this project is for someone who can write javascriot, but more importantly someone with good graphic design sense, and an ability to invent good educational material. An example of thge type of animation I'd like to see is the [A* tutorial](https://www.redblobgames.com/pathfinding/a-star/introduction.html) at Red Blob Games. Potential mentor: Sam Goto, `goto@google.com`.
+Here we're not interested in showing javascript code that implements algorithms, but rather in having interactive graphical demonstrations. So this project is for someone who can write javascriot, but more importantly someone with good graphic design sense, and an ability to invent good educational material. An example of the type of animation I'd like to see is the [A* tutorial](https://www.redblobgames.com/pathfinding/a-star/introduction.html) at Red Blob Games. Potential mentor: Sam Goto, `goto@google.com`.
 
 ## Project 4: Initiate `aima-exercises`
 
