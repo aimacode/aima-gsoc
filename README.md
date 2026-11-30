@@ -1,6 +1,6 @@
-# GSoC Ideas List: `aimacode`
+# aima-gsoc
 
-# (Note: `aimacode` is not participating in GSOC for 2020)
+Google Summer of Code ideas for the projects of the book *[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu)*. (`aimacode` did not take part in GSoC 2020.)
 
 In the past, the <a href="https://github.com/aimacode"><tt>aimacode</tt></a> project has enjoyed the support of the Google
 Summer of Code. We may do so again in 2021. We had a few student interns help write code. Here are some of the requirements and project ideas from past years:
@@ -86,3 +86,7 @@ See:
 	<a href="https://summerofcode.withgoogle.com/archive/2017/organizations/6119722806411264/#projects">2017</a>,
 	<a href="https://summerofcode.withgoogle.com/archive/2016/organizations/5549354102292480/#projects">2016</a>
 </ul>
+
+## Other aimacode projects
+
+[`aima-python`](https://github.com/aimacode/aima-python) · [`aima-java`](https://github.com/aimacode/aima-java) · [`aima-csharp`](https://github.com/aimacode/aima-csharp) · [`aima-scala`](https://github.com/aimacode/aima-scala) · [`aima-julia`](https://github.com/aimacode/aima-julia) · [`aima-lisp`](https://github.com/aimacode/aima-lisp) · [`aima-javascript`](https://github.com/aimacode/aima-javascript) · [`aima-pseudocode`](https://github.com/aimacode/aima-pseudocode) · [`aima-exercises`](https://github.com/aimacode/aima-exercises) · [`aima-data`](https://github.com/aimacode/aima-data) · [`aima-glossary`](https://github.com/aimacode/aima-glossary)
